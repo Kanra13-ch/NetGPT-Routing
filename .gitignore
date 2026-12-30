@@ -1,0 +1,10 @@
+weights/
+runs/
+.env*
+__pycache__/
+*.py[cod]
+.venv/
+*.safetensors
+*.bin
+*.pt
+*.pth

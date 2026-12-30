@@ -1,0 +1,33 @@
+{
+  "seed": 20261119,
+  "source": 3000,
+  "eligible": 607,
+  "excluded_counts": {
+    "ambiguous_or_unsupported": 1804,
+    "overlap_or_duplicate": 429,
+    "reference_disagrees_with_checks": 160
+  },
+  "stage_counts": {
+    "initialize": 106,
+    "topology": 116,
+    "train": 290,
+    "aggregate": 95
+  },
+  "splitting": "question-disjoint; dev64 and confirmation32 fixed before outputs; train128; all four stages balanced",
+  "scope": "verified next-action phase, explicit participant count, necessary argument sanity; not full execution success",
+  "test300_not_used_for_selection": true,
+  "files": {
+    "dev": {
+      "records": 64,
+      "sha256": "9bbe0843c3a8f2234c91a4ff46d487922b462d9adc60737a3c39ae99eb5b1bab"
+    },
+    "confirm": {
+      "records": 32,
+      "sha256": "8e24fcb7f946df3b8683d2e1c7c292a0e26e8493587a3d6e87388c7bdd3e6c7b"
+    },
+    "train": {
+      "records": 128,
+      "sha256": "31fb826ac8c14a5bc75aed45471c29357779c45a7152f85032258f66379eb245"
+    }
+  }
+}
