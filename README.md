@@ -1,6 +1,8 @@
 # NetGPT-Routing
 
-This repository contains the code and datasets for our paper [Optimizing NetGPT via Routing-Based Synergy and Reinforcement Learning](https://arxiv.org/abs/2511.22217), accepted for publication in *IEEE Transactions on Cognitive Communications and Networking* (TCCN, early accept).
+Code and datasets for [Optimizing NetGPT via Routing-Based Synergy and Reinforcement Learning](https://arxiv.org/abs/2511.22217).
+
+Accepted for publication in *IEEE Transactions on Cognitive Communications and Networking* (TCCN).
 
 Download the model checkpoints from [Hugging Face](https://huggingface.co/kanra13/NetGPT-Routing-Models).
 
