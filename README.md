@@ -2,6 +2,8 @@
 
 An edge model proposes the next step in a federated learning job. A second model scores the proposal. The router can keep it or ask a cloud model for another action.
 
+Download the model checkpoints from [Hugging Face](https://huggingface.co/kanra13/NetGPT-Routing-Models).
+
 ## Try the router offline
 
 From the repository root, run `python -m experiments.granite.replay` with Python 3.10 or newer. It uses only the standard library and makes no API calls.
